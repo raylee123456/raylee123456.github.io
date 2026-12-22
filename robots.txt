@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Raylee Studio root site. No advertising or analytics scripts are used yet.
+Sitemap: https://raylee123456.github.io/sitemap.xml

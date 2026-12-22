@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Raylee Studio">
+  <rect width="64" height="64" rx="14" fill="#f5f1e5"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#5a6f5c" stroke-width="2.5"/>
+  <text x="30" y="45" font-family="Georgia, 'Times New Roman', serif" font-size="35" font-weight="700" fill="#3f5e49" text-anchor="middle">R</text>
+  <path d="M43 18c4.5 1.8 7 5.2 7.5 10-4.6-1-7.8-3.4-9.3-7 .4-1.2.9-2.2 1.8-3z" fill="#8fa585"/>
+</svg>
