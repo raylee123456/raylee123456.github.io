@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="google-site-verification" content="Yz9OevMVhfMUEIeHsrsXJW1pYboZ5mTgOCLXvAlo7Q8" />
+<title>Shopify Profit &amp; Fee Calculator (2026–2027) — Card Rates, Plan Fees, Ad Cost &amp; Break-Even ROAS</title>
+<meta name="description" content="Free Shopify profit calculator using 2026–2027 US rates: Basic 2.9% + $0.30, Grow 2.7% + $0.30, Advanced 2.5% + $0.30, third-party gateway fees (2% / 1% / 0.6%), monthly plan cost by orders per month, CPA or ROAS ad spend and break-even ROAS." />
+<link rel="canonical" href="https://raylee123456.github.io/shopify-margin-calc/" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="author" content="Raylee Studio" />
+<meta name="theme-color" content="#008060" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Raylee Studio Margin Tools" />
+<meta property="og:title" content="Shopify Profit &amp; Fee Calculator (2026–2027)" />
+<meta property="og:description" content="Enter a product price to see Shopify card processing, plan fee per order, ad cost and the profit you keep — plus your break-even ROAS." />
+<meta property="og:url" content="https://raylee123456.github.io/shopify-margin-calc/" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Shopify Profit &amp; Fee Calculator (2026–2027)" />
+<meta name="twitter:description" content="Card rates by plan, third-party gateway fees, subscription cost per order, ad spend and break-even ROAS." />
+
+<!--
+  AdSense: paste your AdSense verification snippet here after approval, e.g.
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+  No publisher ID is configured on this site yet.
+-->
+
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="/assets/calc.css?v=20261227" />
+<style>
+  :root { --accent: #008060; --accent-soft: #e6f4ef; }
+  @media (prefers-color-scheme: dark) {
+    :root { --accent: #4fc3a1; --accent-soft: rgba(79, 195, 161, 0.14); }
+  }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Shopify Profit & Fee Calculator",
+      "url": "https://raylee123456.github.io/shopify-margin-calc/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any (web browser)",
+      "inLanguage": "en",
+      "description": "Calculate Shopify payment processing fees by plan (Basic, Grow, Advanced), third-party gateway fees, the monthly plan fee per order, CPA or ROAS ad spend, net profit, margin and break-even ROAS.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Raylee Studio Margin Tools", "item": "https://raylee123456.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "Shopify Profit & Fee Calculator", "item": "https://raylee123456.github.io/shopify-margin-calc/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are Shopify's transaction fees in 2026?",
+          "acceptedAnswer": { "@type": "Answer", "text": "There are two separate fees. Payment processing through Shopify Payments is 2.9% + $0.30 on Basic, 2.7% + $0.30 on Grow and 2.5% + $0.30 on Advanced for standard online cards in the US. Only if you use a third-party payment provider does Shopify add its own transaction fee: 2% on Basic, 1% on Grow and 0.6% on Advanced." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does Shopify cost per month?",
+          "acceptedAnswer": { "@type": "Answer", "text": "For US stores in 2026: Basic is $39 per month ($29 per month when billed yearly), Grow is $105 ($89 yearly) and Advanced is $399 ($359 yearly). There is no setup fee." }
+        },
+        {
+          "@type": "Question",
+          "name": "What ROAS do I need to break even on Shopify?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Break-even ROAS is order revenue divided by profit before ad spend. If a $40 order leaves $20 after fees, product and shipping costs, break-even ROAS is 2.0×. Target a ROAS above that number so every advertised order adds profit." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Shopify charge a fee when I use PayPal?",
+          "acceptedAnswer": { "@type": "Answer", "text": "PayPal Wallet transactions processed by Shopify Payments are charged Shopify Payments' PayPal Wallet rate (from 3.49% + $0.49) rather than the third-party transaction fee. PayPal Express Checkout is exempt from the third-party fee when Shopify Payments is active." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="/"><span class="brand-mark">🧮</span> Raylee Studio <span class="brand-sub">Margin Tools</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/amazon-margin-calc/">Amazon</a>
+      <a href="/ebay-margin-calc/">eBay</a>
+      <a href="/etsy-margin-calc/">Etsy</a>
+      <a href="/shopify-margin-calc/" aria-current="page">Shopify</a>
+      <a href="/privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+
+  <div class="page-head">
+    <span class="eyebrow">Shopify · 2026–2027 US rates</span>
+    <h1>Shopify Profit &amp; Fee Calculator</h1>
+    <p class="lede">Model a Shopify order end to end: the card rate for your plan (Basic, Grow or Advanced), third-party gateway fees, the monthly plan fee spread over your orders, ad spend entered as CPA or ROAS — and the break-even ROAS you need to stay profitable.</p>
+  </div>
+
+  <p class="calc-intro">Everything runs in your browser. Nothing you type is sent anywhere, and your numbers stay saved on this device for next time.</p>
+
+  <div class="mode-tabs" role="tablist" aria-label="Calculation mode">
+    <button class="mode-btn active" data-mode="forward" role="tab" aria-selected="true">Price → Net Profit &amp; ROI</button>
+    <button class="mode-btn" data-mode="reverse" role="tab" aria-selected="false">Target Profit → Product Price</button>
+  </div>
+
+  <div class="grid">
+    <section class="card" aria-label="Order inputs">
+
+      <div class="section-label">Order</div>
+      <div class="field">
+        <label for="price">
+          <span id="mainInputLabel">Product Price</span>
+          <span class="hint" id="mainInputHint">Selling price in your store</span>
+        </label>
+        <div class="input-box">
+          <span class="prefix sym">$</span>
+          <input id="price" type="number" inputmode="decimal" value="39.99" min="0" step="0.50" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="buyerShip">
+          <span>Shipping Charged to Customer</span>
+          <span class="hint">Part of order revenue</span>
+        </label>
+        <div class="input-box">
+          <span class="prefix sym">$</span>
+          <input id="buyerShip" type="number" inputmode="decimal" value="0" min="0" step="0.25" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="cogs">
+          <span>Product Cost (COGS)</span>
+          <span class="hint">Unit + inbound freight</span>
+        </label>
+        <div class="input-box">
+          <span class="prefix sym">$</span>
+          <input id="cogs" type="number" inputmode="decimal" value="12.00" min="0" step="0.25" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="sellerShip">
+          <span>Shipping &amp; Fulfillment Cost</span>
+          <span class="hint">Label, box, pick &amp; pack</span>
+        </label>
+        <div class="input-box">
+          <span class="prefix sym">$</span>
+          <input id="sellerShip" type="number" inputmode="decimal" value="6.00" min="0" step="0.25" />
+        </div>
+      </div>
+
+      <div class="section-label" style="margin-top:16px;">Shopify plan</div>
+      <div class="chips" id="planChips">
+        <button class="chip active" type="button" data-plan="basic">Basic · $39/mo</button>
+        <button class="chip" type="button" data-plan="grow">Grow · $105/mo</button>
+        <button class="chip" type="button" data-plan="advanced">Advanced · $399/mo</button>
+      </div>
+      <div class="chips" id="billingChips" aria-label="Billing period">
+        <button class="chip active" type="button" data-billing="monthly">Pay monthly</button>
+        <button class="chip" type="button" data-billing="yearly">Pay yearly (per-month rate)</button>
+      </div>
+
+      <div class="field">
+        <label for="ordersPerMonth">
+          <span>Orders per Month</span>
+          <span class="hint">Amortizes the plan fee</span>
+        </label>
+        <div class="input-box">
+          <input id="ordersPerMonth" type="number" inputmode="numeric" value="100" min="1" step="10" />
+          <span class="unit">orders</span>
+        </div>
+      </div>
+
+      <div class="section-label" style="margin-top:16px;">Payments</div>
+      <div class="chips" id="payChips">
+        <button class="chip active" type="button" data-method="shopify_standard">Shopify Payments · standard card</button>
+        <button class="chip" type="button" data-method="shopify_premium">Shopify Payments · premium card</button>
+        <button class="chip" type="button" data-method="third_party">Third-party gateway</button>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="payRate"><span id="payRateLabel">Card Rate</span></label>
+          <div class="input-box">
+            <input id="payRate" type="number" inputmode="decimal" value="2.9" min="0" max="20" step="0.1" />
+            <span class="unit">%</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="payFixed"><span>Fixed Fee / Order</span></label>
+          <div class="input-box">
+            <span class="prefix sym">$</span>
+            <input id="payFixed" type="number" inputmode="decimal" value="0.30" min="0" step="0.05" />
+          </div>
+        </div>
+      </div>
+
+      <label class="check-field" for="intlOn" id="intlWrap">
+        <input id="intlOn" type="checkbox" />
+        <span>International card (+1%)
+          <span class="hint">Shopify Payments only — premium and international cards carry higher rates.</span>
+        </span>
+      </label>
+
+      <div class="section-label" style="margin-top:16px;">Marketing</div>
+      <div class="chips" id="adModeChips">
+        <button class="chip active" type="button" data-admode="cpa">Enter CPA ($ per order)</button>
+        <button class="chip" type="button" data-admode="roas">Enter ROAS (×)</button>
+      </div>
+
+      <div class="field" id="cpaField">
+        <label for="cpa">
+          <span>Ad Cost per Order (CPA)</span>
+          <span class="hint">Spend ÷ orders</span>
+        </label>
+        <div class="input-box">
+          <span class="prefix sym">$</span>
+          <input id="cpa" type="number" inputmode="decimal" value="5.00" min="0" step="0.25" />
+        </div>
+      </div>
+
+      <div class="field" id="roasField" style="display:none;">
+        <label for="roas">
+          <span>ROAS</span>
+          <span class="hint">Revenue ÷ ad spend</span>
+        </label>
+        <div class="input-box">
+          <input id="roas" type="number" inputmode="decimal" value="3.0" min="0" max="100" step="0.1" />
+          <span class="unit">×</span>
+        </div>
+      </div>
+      <p class="note" id="adHint" style="margin-top:0;margin-bottom:12px;"></p>
+
+      <div class="field">
+        <label for="extras">
+          <span>Apps &amp; Other Costs per Order</span>
+          <span class="hint">Optional</span>
+        </label>
+        <div class="input-box">
+          <span class="prefix sym">$</span>
+          <input id="extras" type="number" inputmode="decimal" value="0" min="0" step="0.10" />
+        </div>
+      </div>
+
+    </section>
+
+    <section class="card" aria-label="Results">
+      <div class="kpi-row">
+        <div class="kpi">
+          <div class="kpi-title" id="kpi1Title">Net Profit / Order</div>
+          <div class="kpi-val" id="kpi1Val">$0.00</div>
+          <div class="kpi-sub" id="kpi1Sub">Margin 0.0%</div>
+        </div>
+        <div class="kpi secondary">
+          <div class="kpi-title">ROI · Break-even ROAS</div>
+          <div class="kpi-val" id="kpi2Val">0.0%</div>
+          <div class="kpi-sub" id="kpi2Sub">Break-even ROAS: 0.0×</div>
+        </div>
+      </div>
+
+      <div class="legend" aria-hidden="true">
+        <span><i style="background:var(--profit);"></i>Profit</span>
+        <span><i style="background:#64748b;"></i>Product, shipping, ads, plan</span>
+        <span><i style="background:var(--accent);"></i>Payment fees</span>
+      </div>
+      <div class="bar" aria-hidden="true">
+        <div class="bar-profit" id="barProfit" style="width:34%"></div>
+        <div class="bar-cost" id="barCost" style="width:36%"></div>
+        <div class="bar-fee" id="barFee" style="width:30%"></div>
+      </div>
+
+      <div class="receipt">
+        <div class="r-row">
+          <span class="k">Order revenue <small>Product price + shipping charged</small></span>
+          <span class="v" id="rRevenue">$0.00</span>
+        </div>
+        <div class="r-row">
+          <span class="k" id="rPayLabel">Shopify Payments (2.9% + $0.30)</span>
+          <span class="v" id="rPay">-$0.00</span>
+        </div>
+        <div class="r-row" id="rowThird" style="display:none;">
+          <span class="k" id="rThirdLabel">Shopify third-party fee</span>
+          <span class="v" id="rThird">-$0.00</span>
+        </div>
+        <div class="r-row">
+          <span class="k" id="rPlanLabel">Plan fee per order</span>
+          <span class="v" id="rPlan">-$0.00</span>
+        </div>
+        <div class="r-row">
+          <span class="k" id="rAdLabel">Ad cost</span>
+          <span class="v" id="rAd">-$0.00</span>
+        </div>
+        <div class="r-row">
+          <span class="k">Shipping &amp; fulfillment cost</span>
+          <span class="v" id="rShip">-$0.00</span>
+        </div>
+        <div class="r-row">
+          <span class="k">Product cost (COGS)</span>
+          <span class="v" id="rCogs">-$0.00</span>
+        </div>
+        <div class="r-row">
+          <span class="k">Apps &amp; other costs</span>
+          <span class="v" id="rExtras">-$0.00</span>
+        </div>
+        <div class="r-row total">
+          <span class="k">Net Profit</span>
+          <span class="v" id="rProfit">$0.00</span>
+        </div>
+      </div>
+
+      <div class="action-row">
+        <button class="act-btn primary" id="copyBtn" type="button">Copy summary</button>
+      </div>
+
+      <p class="note" id="planNote">Plan fee is spread over the orders per month you enter.</p>
+      <p class="note">
+        Estimates use Shopify's published US rates (checked December 2026) for online standard-card sales. Rates vary by country and card type — confirm in Shopify Admin → Settings → Payments.
+      </p>
+    </section>
+  </div>
+
+  <section class="section-block">
+    <article class="content">
+      <h2 style="margin-top:0;">How Shopify fees work in 2026–2027</h2>
+      <p>A Shopify order carries a <strong>payment processing fee</strong> (or your third-party gateway's rate), the <strong>monthly plan fee</strong> spread across your orders, and — only if you use a payment provider other than Shopify Payments — Shopify's <strong>third-party transaction fee</strong>. Most stores are on the Shopify Payments rate table below.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Plan (US, 2026)</th><th>Monthly</th><th>Billed yearly</th><th>Standard online card</th><th>Premium card</th><th>Third-party gateway fee</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Basic</strong></td><td>$39/mo</td><td>$29/mo</td><td>2.9% + $0.30</td><td>3.5% + $0.30</td><td>2%</td></tr>
+            <tr><td><strong>Grow</strong></td><td>$105/mo</td><td>$89/mo</td><td>2.7% + $0.30</td><td>3.3% + $0.30</td><td>1%</td></tr>
+            <tr><td><strong>Advanced</strong></td><td>$399/mo</td><td>$359/mo</td><td>2.5% + $0.30</td><td>3.1% + $0.30</td><td>0.6%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="formula">order revenue    = product price + shipping charged to customer
+processing fee   = card / gateway rate % × order revenue + $0.30
+third-party fee  = order revenue × plan rate (2% Basic · 1% Grow · 0.6% Advanced)
+plan fee / order = plan price per month ÷ orders per month
+ad cost          = CPA $   or   order revenue ÷ ROAS
+net profit       = order revenue − processing − third-party fee − plan fee
+                   − ad cost − product cost − shipping − apps &amp; extras
+margin           = net profit ÷ order revenue
+break-even ROAS  = order revenue ÷ profit before ad spend</div>
+
+      <h3>Other charges worth knowing</h3>
+      <ul>
+        <li><strong>International cards:</strong> +1% on Shopify Payments online transactions.</li>
+        <li><strong>PayPal Wallet:</strong> from 3.49% + $0.49 through Shopify Payments (PayPal Express Checkout is exempt from the third-party fee when Shopify Payments is active).</li>
+        <li><strong>Third-party transaction fee base:</strong> (product cost after discounts + tax + shipping charges) × 2% / 1% / 0.6% by plan.</li>
+        <li><strong>Not included here:</strong> apps and themes, chargeback fees ($15 in the US), currency conversion (1.5% for US stores), and the 1% marketplace order fee after 50 synced marketplace orders a month (capped at $99).</li>
+      </ul>
+
+      <h2>Ways to protect your Shopify margin</h2>
+      <ul>
+        <li><strong>Use Shopify Payments where you can.</strong> An outside gateway adds Shopify's third-party fee on top of the provider's own rate — 2% on Basic. If you must use an external gateway, enter its rate here and the calculator adds both.</li>
+        <li><strong>Match the plan to your volume.</strong> Moving from Basic to Grow saves 0.2 percentage points of card fees for $66 more a month — it breaks even around $33,000 a month in online card sales. Grow to Advanced adds another $294/month and breaks even around $147,000 a month. Below those levels, the lower plan keeps more profit.</li>
+        <li><strong>Set ad bids from break-even ROAS.</strong> Break-even ROAS is order revenue divided by profit before ad spend. In the default example ($39.99 price, $18 in product and shipping cost) break-even ROAS is about 2.0× — bid to a target ROAS above it.</li>
+        <li><strong>Mix premium and international cards into your rate.</strong> Premium cards cost 0.6 points more and international cards add 1%; a blended rate is more honest than the headline standard-card rate.</li>
+        <li><strong>Amortize the subscription.</strong> $39/month is $0.39 per order at 100 orders but $3.90 at 10 orders — enter your real monthly order count.</li>
+      </ul>
+
+      <h2>Quick answers</h2>
+      <h3>What are Shopify's transaction fees in 2026?</h3>
+      <p>Two separate fees. Payment processing with Shopify Payments is 2.9% + $0.30 (Basic), 2.7% + $0.30 (Grow) and 2.5% + $0.30 (Advanced) for standard online cards in the US. Shopify's own transaction fee — 2%, 1% or 0.6% by plan — applies only when you use a third-party payment provider instead of Shopify Payments.</p>
+      <h3>How much does Shopify cost per month?</h3>
+      <p>Basic is $39/month ($29/month billed yearly), Grow $105 ($89 yearly) and Advanced $399 ($359 yearly) for US stores. There is no setup fee.</p>
+      <h3>What ROAS do I need to break even on Shopify?</h3>
+      <p>Break-even ROAS = order revenue ÷ profit before ad spend. If a $40 order leaves $20 after fees, product and shipping costs, break-even ROAS is 2.0×. Advertise only when your target ROAS is above that.</p>
+      <h3>Does Shopify charge a fee when I use PayPal?</h3>
+      <p>PayPal Wallet transactions processed by Shopify Payments are charged the PayPal Wallet rate (from 3.49% + $0.49), not the third-party transaction fee. PayPal Express Checkout is exempt from the third-party fee when Shopify Payments is active.</p>
+
+      <p class="meta-line">Fee references: <a href="https://www.shopify.com/pricing" rel="nofollow noopener" target="_blank">Shopify pricing</a>, <a href="https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees" rel="nofollow noopener" target="_blank">Shopify Help — Third-party transaction fees</a>, <a href="https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/pricing-overview" rel="nofollow noopener" target="_blank">Shopify Help — Pricing plans</a>. Rates checked on 27 December 2026.</p>
+    </article>
+  </section>
+
+  <section>
+    <h2 class="cross-links-title">More free margin calculators</h2>
+    <p class="cross-links-lede">Compare the same product across marketplaces with the other Raylee Studio calculators.</p>
+    <div class="card-grid">
+      <a class="guide-card" href="/amazon-margin-calc/">
+        <span class="gc-tag">Amazon</span>
+        <h3>Amazon FBA &amp; FBM Margin Calculator</h3>
+        <p>Referral fees, FBA fulfillment, net profit, ROI and break-even ACoS — with 2027 fee changes.</p>
+      </a>
+      <a class="guide-card" href="/ebay-margin-calc/">
+        <span class="gc-tag">eBay</span>
+        <h3>eBay Fee &amp; Margin Calculator</h3>
+        <p>Final value fees by category, per-order fee, Promoted Listings and the 1.65% international fee.</p>
+      </a>
+      <a class="guide-card" href="/etsy-margin-calc/">
+        <span class="gc-tag">Etsy</span>
+        <h3>Etsy Fee &amp; Profit Calculator</h3>
+        <p>Listing, transaction, payment processing, Offsite Ads and VAT on seller fees — by country.</p>
+      </a>
+      <a class="guide-card current" href="/shopify-margin-calc/" aria-current="page">
+        <span class="gc-tag">Shopify · You are here</span>
+        <h3>Shopify Profit &amp; Fee Calculator</h3>
+        <p>Plan fees, Shopify Payments card rates, third-party gateway fees, ad cost and break-even ROAS.</p>
+      </a>
+    </div>
+    <p class="note" style="margin-top:4px;">한국어 도구: <a href="/seller-margin-calc/">셀러·프리랜서 마진 계산기</a> · <a href="/">전체 도구 보기</a></p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="/">All tools</a>
+      <a href="/amazon-margin-calc/">Amazon</a>
+      <a href="/ebay-margin-calc/">eBay</a>
+      <a href="/etsy-margin-calc/">Etsy</a>
+      <a href="/shopify-margin-calc/">Shopify</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="mailto:lsnhihi@gmail.com">Contact</a>
+    </div>
+    <p>Raylee Studio Margin Tools — free margin calculators for online sellers. Independent, not affiliated with Amazon, eBay, Etsy or Shopify.</p>
+    <p class="disclaimer">
+      Shopify is a trademark of Shopify Inc. This site is an independent tool and is not endorsed by or affiliated with Shopify. Fee figures are estimates based on Shopify's published US pricing and may change; always confirm current rates in your Shopify admin before making pricing decisions. Nothing on this site is financial, tax or legal advice.
+    </p>
+    <p>© 2026 Raylee Studio · lsnhihi@gmail.com</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const KEY = "shopify_calc_";
+  const get = (k, fb) => { try { const v = localStorage.getItem(KEY + k); return v === null ? fb : v; } catch (e) { return fb; } };
+  const set = (k, v) => { try { localStorage.setItem(KEY + k, String(v)); } catch (e) {} };
+  const num = (id) => Math.max(0, Number($(id).value) || 0);
+  const fmt = (n) => (n < 0 ? "-$" + Math.abs(n).toFixed(2) : "$" + n.toFixed(2));
+
+  const PLANS = {
+    basic:    { label: "Basic",    monthly: 39,  yearly: 29,  card: 2.9, premium: 3.5, thirdParty: 2.0, tpLabel: "2%" },
+    grow:     { label: "Grow",     monthly: 105, yearly: 89,  card: 2.7, premium: 3.3, thirdParty: 1.0, tpLabel: "1%" },
+    advanced: { label: "Advanced", monthly: 399, yearly: 359, card: 2.5, premium: 3.1, thirdParty: 0.6, tpLabel: "0.6%" }
+  };
+
+  let mode = get("mode", "forward");
+  let planKey = get("plan", "basic");
+  if (!PLANS[planKey]) planKey = "basic";
+  let billing = get("billing", "monthly");
+  if (billing !== "monthly" && billing !== "yearly") billing = "monthly";
+  let method = get("method", "shopify_standard");
+  if (["shopify_standard", "shopify_premium", "third_party"].indexOf(method) < 0) method = "shopify_standard";
+  let adMode = get("adMode", "cpa");
+  if (adMode !== "cpa" && adMode !== "roas") adMode = "cpa";
+
+  function planPrice() {
+    const p = PLANS[planKey];
+    return billing === "yearly" ? p.yearly : p.monthly;
+  }
+
+  function defaultMethodRate() {
+    const p = PLANS[planKey];
+    if (method === "third_party") return 2.9;
+    if (method === "shopify_premium") return p.premium;
+    return p.card;
+  }
+
+  function resetPayFields() {
+    if (method === "third_party") {
+      $("payRate").value = get("tp_rate", "2.9");
+      $("payFixed").value = get("tp_fixed", "0.30");
+    } else {
+      $("payRate").value = defaultMethodRate();
+      $("payFixed").value = 0.30;
+    }
+    set("payRate", $("payRate").value);
+    set("payFixed", $("payFixed").value);
+  }
+
+  function compute(price) {
+    const buyerShip = num("buyerShip");
+    const cogs = num("cogs");
+    const shipCost = num("sellerShip");
+    const orders = Math.max(1, num("ordersPerMonth"));
+    const extras = num("extras");
+    const p = PLANS[planKey];
+
+    const planFee = planPrice() / orders;
+    const revenue = price + buyerShip;
+    const isThird = method === "third_party";
+    const intlOn = !isThird && $("intlOn").checked;
+    const baseRate = num("payRate");
+    const payFixed = num("payFixed");
+    const effRate = baseRate + (intlOn ? 1 : 0);
+    const paymentFee = revenue * effRate / 100 + payFixed;
+    const thirdFee = isThird ? revenue * p.thirdParty / 100 : 0;
+
+    let adCost;
+    const roasVal = num("roas");
+    if (adMode === "roas") {
+      adCost = roasVal > 0 ? revenue / roasVal : 0;
+    } else {
+      adCost = num("cpa");
+    }
+
+    const profit = revenue - paymentFee - thirdFee - planFee - adCost - cogs - shipCost - extras;
+    const margin = revenue > 0 ? (profit / revenue) * 100 : 0;
+    const roi = cogs > 0 ? (profit / cogs) * 100 : 0;
+    const preAd = profit + adCost;
+    const breakEvenRoas = preAd > 0 ? revenue / preAd : 0;
+    const equivRoas = adCost > 0 ? revenue / adCost : 0;
+
+    return {
+      price: price, buyerShip: buyerShip, revenue: revenue, cogs: cogs, shipCost: shipCost,
+      orders: orders, extras: extras, planLabel: p.label, planMonthly: planPrice(), planFee: planFee,
+      isThird: isThird, intlOn: intlOn, baseRate: baseRate, effRate: effRate, payFixed: payFixed,
+      paymentFee: paymentFee, thirdFee: thirdFee, adCost: adCost, roasVal: roasVal,
+      profit: profit, margin: margin, roi: roi, preAd: preAd,
+      breakEvenRoas: breakEvenRoas, equivRoas: equivRoas
+    };
+  }
+
+  function solvePrice(target) {
+    let lo = 0;
+    let hi = Math.max(100, target * 10 + 1000);
+    let guard = 0;
+    while (compute(hi).profit < target && hi < 1e8 && guard < 40) { hi *= 2; guard++; }
+    for (let i = 0; i < 60; i++) {
+      const mid = (lo + hi) / 2;
+      if (compute(mid).profit >= target) hi = mid; else lo = mid;
+    }
+    let p = Math.ceil(hi * 100) / 100;
+    let g2 = 0;
+    while (compute(p).profit < target - 1e-9 && g2 < 300) { p = Math.round((p + 0.01) * 100) / 100; g2++; }
+    return Math.max(0, p);
+  }
+
+  function render() {
+    document.querySelectorAll(".mode-btn").forEach((b) => {
+      const on = b.dataset.mode === mode;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    document.querySelectorAll("#planChips .chip").forEach((c) => c.classList.toggle("active", c.dataset.plan === planKey));
+    document.querySelectorAll("#billingChips .chip").forEach((c) => c.classList.toggle("active", c.dataset.billing === billing));
+    document.querySelectorAll("#payChips .chip").forEach((c) => c.classList.toggle("active", c.dataset.method === method));
+    document.querySelectorAll("#adModeChips .chip").forEach((c) => c.classList.toggle("active", c.dataset.admode === adMode));
+
+    $("cpaField").style.display = adMode === "cpa" ? "block" : "none";
+    $("roasField").style.display = adMode === "roas" ? "block" : "none";
+    $("intlOn").disabled = method === "third_party";
+    $("intlWrap").style.opacity = method === "third_party" ? "0.5" : "1";
+
+    $("payRateLabel").textContent = method === "third_party" ? "Gateway Rate" : "Card Rate";
+
+    if (mode === "reverse") {
+      $("mainInputLabel").textContent = "Target Net Profit";
+      $("mainInputHint").textContent = "Profit you want per order";
+      $("kpi1Title").textContent = "Recommended Product Price";
+    } else {
+      $("mainInputLabel").textContent = "Product Price";
+      $("mainInputHint").textContent = "Selling price in your store";
+      $("kpi1Title").textContent = "Net Profit / Order";
+    }
+
+    let r;
+    if (mode === "reverse") {
+      r = compute(solvePrice(num("price")));
+      $("kpi1Val").textContent = fmt(r.price);
+      $("kpi1Val").classList.remove("negative");
+      $("kpi1Sub").textContent = "Net profit " + fmt(r.profit) + " (" + r.margin.toFixed(1) + "%)";
+    } else {
+      r = compute(num("price"));
+      $("kpi1Val").textContent = fmt(r.profit);
+      $("kpi1Val").classList.toggle("negative", r.profit < 0);
+      $("kpi1Sub").textContent = "Margin " + r.margin.toFixed(1) + "%";
+    }
+
+    $("kpi2Val").textContent = r.roi.toFixed(1) + "%";
+    if (r.preAd > 0) {
+      $("kpi2Sub").textContent = "Break-even ROAS: " + r.breakEvenRoas.toFixed(2) + "×";
+    } else {
+      $("kpi2Sub").textContent = "Break-even ROAS: not profitable even with $0 ads";
+    }
+
+    $("rRevenue").textContent = fmt(r.revenue);
+    var rateText = String(Number(r.effRate.toFixed(2)));
+    $("rPayLabel").textContent = (r.isThird ? "Gateway fee (" : "Shopify Payments (") + rateText + "% + " + fmt(r.payFixed) + ")" + (r.intlOn ? " incl. +1% international" : "");
+    $("rPay").textContent = "-" + fmt(r.paymentFee);
+    $("rThirdLabel").textContent = "Shopify third-party fee (" + PLANS[planKey].tpLabel + ")";
+    $("rThird").textContent = "-" + fmt(r.thirdFee);
+    $("rowThird").style.display = r.isThird ? "flex" : "none";
+    $("rPlanLabel").textContent = "Plan fee (" + r.planLabel + " " + fmt(r.planMonthly) + "/mo ÷ " + r.orders + " orders)";
+    $("rPlan").textContent = "-" + fmt(r.planFee);
+    $("rAdLabel").textContent = adMode === "roas" ? "Ad cost (ROAS " + r.roasVal + "×)" : "Ad cost (CPA " + fmt(num("cpa")) + ")";
+    $("rAd").textContent = "-" + fmt(r.adCost);
+    $("rShip").textContent = "-" + fmt(r.shipCost);
+    $("rCogs").textContent = "-" + fmt(r.cogs);
+    $("rExtras").textContent = "-" + fmt(r.extras);
+    $("rProfit").textContent = fmt(r.profit);
+
+    if (adMode === "cpa") {
+      $("adHint").textContent = r.adCost > 0
+        ? "At " + fmt(r.adCost) + " ad cost per order, ROAS is " + r.equivRoas.toFixed(2) + "× on this order revenue."
+        : "Enter the ad spend it takes to get one order (spend ÷ orders).";
+    } else {
+      $("adHint").textContent = r.adCost > 0
+        ? "At " + r.roasVal + "× ROAS, ad cost is " + fmt(r.adCost) + " per order."
+        : "Enter ROAS (revenue ÷ ad spend).";
+    }
+
+    $("planNote").textContent = "Plan fee: " + fmt(r.planMonthly) + " per month ÷ " + r.orders + " orders = " + fmt(r.planFee) + " per order (" + r.planLabel + ", " + (billing === "yearly" ? "yearly billing rate" : "monthly billing") + ").";
+
+    if (r.revenue > 0) {
+      const pW = Math.max(0, r.profit);
+      const cW = Math.max(0, r.cogs + r.shipCost + r.adCost + r.planFee + r.extras);
+      const fW = Math.max(0, r.paymentFee + r.thirdFee);
+      const sum = pW + cW + fW || 1;
+      $("barProfit").style.width = (pW / sum * 100) + "%";
+      $("barCost").style.width = (cW / sum * 100) + "%";
+      $("barFee").style.width = (fW / sum * 100) + "%";
+    }
+  }
+
+  function summaryText() {
+    const r = mode === "reverse" ? compute(solvePrice(num("price"))) : compute(num("price"));
+    const p = PLANS[planKey];
+    const lines = [];
+    lines.push("SHOPIFY MARGIN SUMMARY");
+    lines.push("Plan: " + p.label + " (" + (billing === "yearly" ? "yearly billing" : "monthly billing") + ")");
+    lines.push("Payment: " + (r.isThird ? "Third-party gateway" : (method === "shopify_premium" ? "Shopify Payments premium card" : "Shopify Payments standard card")) + (r.intlOn ? " + international" : ""));
+    lines.push("Date: " + new Date().toISOString().slice(0, 10));
+    lines.push("");
+    lines.push("Product price:          " + fmt(r.price));
+    lines.push("Shipping charged:       +" + fmt(r.buyerShip));
+    lines.push("Order revenue:          " + fmt(r.revenue));
+    lines.push("Payment fee (" + r.effRate + "% + " + fmt(r.payFixed) + "): -" + fmt(r.paymentFee));
+    if (r.isThird) lines.push("Shopify third-party fee: -" + fmt(r.thirdFee));
+    lines.push("Plan fee per order:     -" + fmt(r.planFee));
+    lines.push("Ad cost:                -" + fmt(r.adCost) + (adMode === "roas" ? "  (ROAS " + r.roasVal + "×)" : "  (CPA)"));
+    lines.push("Shipping & fulfillment: -" + fmt(r.shipCost));
+    lines.push("Product cost (COGS):    -" + fmt(r.cogs));
+    lines.push("Apps & extras:          -" + fmt(r.extras));
+    lines.push("");
+    lines.push("Net profit per order:   " + fmt(r.profit) + "  (" + r.margin.toFixed(1) + "% margin, " + r.roi.toFixed(1) + "% ROI)");
+    lines.push(r.preAd > 0 ? "Break-even ROAS:        " + r.breakEvenRoas.toFixed(2) + "×" : "Break-even ROAS:        not profitable even with $0 ads");
+    lines.push("");
+    lines.push("Estimates use Shopify's published US rates (checked Dec 2026); confirm in Shopify admin.");
+    lines.push("Calculated at raylee123456.github.io/shopify-margin-calc/");
+    return lines.join("\n");
+  }
+
+  function flash(btn, text) {
+    const original = btn.textContent;
+    btn.textContent = text;
+    btn.disabled = true;
+    setTimeout(function () { btn.textContent = original; btn.disabled = false; }, 1500);
+  }
+
+  function copyText(text, btn, okText) {
+    const done = function () { flash(btn, okText); };
+    const fallback = function () {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); done(); } catch (e) { flash(btn, "Copy failed"); }
+      document.body.removeChild(ta);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  // restore saved inputs
+  $("price").value = get("price", "39.99");
+  $("buyerShip").value = get("buyerShip", "0");
+  $("cogs").value = get("cogs", "12.00");
+  $("sellerShip").value = get("sellerShip", "6.00");
+  $("ordersPerMonth").value = get("ordersPerMonth", "100");
+  $("cpa").value = get("cpa", "5.00");
+  $("roas").value = get("roas", "3.0");
+  $("extras").value = get("extras", "0");
+  $("intlOn").checked = get("intlOn", "0") === "1";
+  $("payRate").value = get("payRate", defaultMethodRate());
+  $("payFixed").value = get("payFixed", "0.30");
+
+  document.querySelectorAll(".mode-btn").forEach((b) => {
+    b.addEventListener("click", function () { mode = b.dataset.mode; set("mode", mode); render(); });
+  });
+
+  document.querySelectorAll("#planChips .chip").forEach((c) => {
+    c.addEventListener("click", function () {
+      planKey = c.dataset.plan; set("plan", planKey); resetPayFields(); render();
+    });
+  });
+
+  document.querySelectorAll("#billingChips .chip").forEach((c) => {
+    c.addEventListener("click", function () { billing = c.dataset.billing; set("billing", billing); render(); });
+  });
+
+  document.querySelectorAll("#payChips .chip").forEach((c) => {
+    c.addEventListener("click", function () {
+      method = c.dataset.method; set("method", method); resetPayFields(); render();
+    });
+  });
+
+  document.querySelectorAll("#adModeChips .chip").forEach((c) => {
+    c.addEventListener("click", function () { adMode = c.dataset.admode; set("adMode", adMode); render(); });
+  });
+
+  $("payRate").addEventListener("input", function () {
+    set("payRate", $("payRate").value);
+    if (method === "third_party") set("tp_rate", $("payRate").value);
+    render();
+  });
+  $("payFixed").addEventListener("input", function () {
+    set("payFixed", $("payFixed").value);
+    if (method === "third_party") set("tp_fixed", $("payFixed").value);
+    render();
+  });
+
+  ["price", "buyerShip", "cogs", "sellerShip", "ordersPerMonth", "cpa", "roas", "extras"].forEach(function (id) {
+    $(id).addEventListener("input", function () { set(id, $(id).value); render(); });
+  });
+
+  $("intlOn").addEventListener("change", function () { set("intlOn", $("intlOn").checked ? "1" : "0"); render(); });
+
+  $("copyBtn").addEventListener("click", function () {
+    copyText(summaryText(), $("copyBtn"), "Copied ✓");
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

@@ -17,6 +17,12 @@
   --seller-soft: #e4f3f0;
   --amazon: #b45309;
   --amazon-soft: #fdf0e3;
+  --ebay: #3665f3;
+  --ebay-soft: #eef3ff;
+  --etsy: #c9511b;
+  --etsy-soft: #fff1e8;
+  --shopify: #008060;
+  --shopify-soft: #e6f4ef;
   --on-tool: #ffffff;
   --shadow: 0 1px 2px rgba(29, 35, 30, 0.04), 0 10px 28px rgba(29, 35, 30, 0.06);
   --radius: 18px;
@@ -40,6 +46,12 @@
     --seller-soft: rgba(45, 212, 191, 0.14);
     --amazon: #fb923c;
     --amazon-soft: rgba(251, 146, 60, 0.14);
+    --ebay: #7aa2ff;
+    --ebay-soft: rgba(122, 162, 255, 0.14);
+    --etsy: #fb9a5c;
+    --etsy-soft: rgba(251, 154, 92, 0.14);
+    --shopify: #4fc3a1;
+    --shopify-soft: rgba(79, 195, 161, 0.14);
     --on-tool: #0d1510;
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 30px rgba(0, 0, 0, 0.35);
   }
@@ -261,6 +273,9 @@ button:focus-visible {
 }
 .tool.seller { --tool: var(--seller); --tool-soft: var(--seller-soft); }
 .tool.amazon { --tool: var(--amazon); --tool-soft: var(--amazon-soft); }
+.tool.ebay { --tool: var(--ebay); --tool-soft: var(--ebay-soft); }
+.tool.etsy { --tool: var(--etsy); --tool-soft: var(--etsy-soft); }
+.tool.shopify { --tool: var(--shopify); --tool-soft: var(--shopify-soft); }
 
 .tool .meta {
   align-self: flex-start;
